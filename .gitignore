@@ -1,0 +1,36 @@
+# Environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Data — large files, re-ingested on deploy
+data/embeddings/index.jsonl
+data/images/
+data/raw/
+data/processed/
+
+# Logs
+*.log
+api.log
+ui.log
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Test artefacts
+.pytest_cache/
+htmlcov/
+.coverage
